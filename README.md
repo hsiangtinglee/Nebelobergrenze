@@ -26,9 +26,11 @@ The goal is to clean, explore, and analyze the data to derive meaningful insight
 Date 2026-02-09:
 
 Bern: 🌫️ Foggy
+
 Gurten: 🌫️ Foggy
+
 Bantiger: ☀️ Sunny
+
 Niederhorn: ☀️ Sunny
 
 Estimated fog upper limit ≈ 1200 m (from Bantiger)
-
