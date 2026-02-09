@@ -19,3 +19,16 @@ The goal is to clean, explore, and analyze the data to derive meaningful insight
 1. Clone the repository  
    ```bash
    git clone https://github.com/hsiangtinglee/Nebelobergrenze.git
+
+
+## Sample output
+
+Date 2026-02-09:
+
+Bern: 🌫️ Foggy
+Gurten: 🌫️ Foggy
+Bantiger: ☀️ Sunny
+Niederhorn: ☀️ Sunny
+
+Estimated fog upper limit ≈ 1200 m (from Bantiger)
+
